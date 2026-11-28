@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import ast
+import argparse
 import base64
 import gzip
 from io import StringIO
@@ -28,7 +29,7 @@ SOURCE_NAMES = {
     "ward": "07_ward_clustering.ipynb", "iforest": "08_isolation_forest_outliers.ipynb",
     "summary": "09_summary_analysis.ipynb", "size": "10_training_size_feature_selection.ipynb",
 }
-SOURCES = {key: json.loads((REPO / "notebooks" / value).read_text()) for key, value in SOURCE_NAMES.items()}
+SOURCES = {key: json.loads((REPO / "archive" / "notebooks" / value).read_text()) for key, value in SOURCE_NAMES.items()}
 PREPROCESSING_ENVIRONMENT_AP = [0.6138426915714859, 0.6009390811566978, 0.5958167611627746,
                                 0.5998595090884562, 0.6117266974678451]
 
@@ -62,7 +63,7 @@ def records(frame):
 
 def references():
     result = {}
-    for path in sorted((REPO / "results").glob("*.csv")):
+    for path in sorted((REPO / "archive" / "results").glob("*.csv")):
         result[path.name] = {"rows": records(pd.read_csv(path)), "decimals": None}
     result["preprocessing_reference"] = {"rows": records(tables("prep", 7)[0]), "decimals": 4}
     result["rf_initial_reference"] = {"rows": records(tables("rf", 6)[0]), "decimals": 4}
@@ -290,7 +291,7 @@ def shared_code(refs):
     parts.append(UTILITIES)
     # Reference checking uses embedded results, not another notebook's CSV.
     source = "\n\n".join(parts)
-    source = source.replace("saved = pd.read_csv(Path(repo_root) / 'results/lr_knn_tuning_folds.csv')",
+    source = source.replace("saved = pd.read_csv(Path(repo_root) / 'archive/results/lr_knn_tuning_folds.csv')",
                             "saved = pd.DataFrame(REFERENCES['baseline_lr_knn_tuning']['rows'])" if "baseline_lr_knn_tuning" in refs
                             else "saved = pd.DataFrame(REFERENCES['lr_knn_tuning_folds.csv']['rows'])")
     return source
@@ -668,4 +669,8 @@ finish(1)
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output-dir", type=Path, default=DEST,
+                        help="Output directory (default: final_submission/).")
+    DEST = parser.parse_args().output_dir
     main()

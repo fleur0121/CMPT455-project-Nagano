@@ -314,7 +314,7 @@ def paired_outlier_differences(fold_results, baseline_condition="No removal"):
 
 def check_no_removal_baseline(fold_results, repo_root):
     current = fold_results.loc[fold_results.condition == "No removal"]
-    saved = pd.read_csv(Path(repo_root) / "results/lr_knn_tuning_folds.csv")
+    saved = pd.read_csv(Path(repo_root) / "archive/results/lr_knn_tuning_folds.csv")
     rows = []
     for model_name, params in [("Logistic Regression", {"C": 0.1}),
                                 ("k-NN", {"n_neighbors": 51, "weights": "uniform"})]:
