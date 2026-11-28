@@ -1,0 +1,31 @@
+section,item,model,condition,metric,value,source
+data,adult rows,,age >= 18,rows,215574,UCI adult filtering
+data,original predictors,,before feature exclusions,features,40,prepared dataset
+data,baseline predictors,,migration excluded,features,33,select_features
+data,high income,,all adults,rate,0.08612355849963353,prepare_xy
+preprocessing,encoded columns,,drop,onehot_output_columns,441,training-only fitted preprocessor
+preprocessing,encoded columns,,keep,onehot_output_columns,471,training-only fitted preprocessor
+preprocessing,AP_mean,,migration=drop; money=raw; class_weight=none,AP_mean,0.6048280892678959,preprocessing five-fold CV
+preprocessing,AP_sd,,migration=drop; money=raw; class_weight=none,AP_sd,0.00758003630301445,preprocessing five-fold CV
+preprocessing,ROC_AUC_mean,,migration=drop; money=raw; class_weight=none,ROC_AUC_mean,0.919908053435233,preprocessing five-fold CV
+preprocessing,AP_mean,,migration=keep; money=raw; class_weight=none,AP_mean,0.6044369480894519,preprocessing five-fold CV
+preprocessing,AP_sd,,migration=keep; money=raw; class_weight=none,AP_sd,0.007058386501000892,preprocessing five-fold CV
+preprocessing,ROC_AUC_mean,,migration=keep; money=raw; class_weight=none,ROC_AUC_mean,0.9197146398146826,preprocessing five-fold CV
+preprocessing,AP_mean,,migration=keep; money=raw; class_weight=balanced,AP_mean,0.5977152574898414,preprocessing five-fold CV
+preprocessing,AP_sd,,migration=keep; money=raw; class_weight=balanced,AP_sd,0.008983417180568859,preprocessing five-fold CV
+preprocessing,ROC_AUC_mean,,migration=keep; money=raw; class_weight=balanced,ROC_AUC_mean,0.9179403106375148,preprocessing five-fold CV
+preprocessing,AP_mean,,migration=drop; money=raw; class_weight=balanced,AP_mean,0.5974892239024777,preprocessing five-fold CV
+preprocessing,AP_sd,,migration=drop; money=raw; class_weight=balanced,AP_sd,0.009461770257903478,preprocessing five-fold CV
+preprocessing,ROC_AUC_mean,,migration=drop; money=raw; class_weight=balanced,ROC_AUC_mean,0.9183328020594423,preprocessing five-fold CV
+preprocessing,AP_mean,,migration=drop; money=log1p; class_weight=none,AP_mean,0.5926920499409836,preprocessing five-fold CV
+preprocessing,AP_sd,,migration=drop; money=log1p; class_weight=none,AP_sd,0.015297577405072755,preprocessing five-fold CV
+preprocessing,ROC_AUC_mean,,migration=drop; money=log1p; class_weight=none,ROC_AUC_mean,0.9181338984474412,preprocessing five-fold CV
+preprocessing,AP_mean,,migration=keep; money=log1p; class_weight=none,AP_mean,0.5922307943344146,preprocessing five-fold CV
+preprocessing,AP_sd,,migration=keep; money=log1p; class_weight=none,AP_sd,0.014864169435782991,preprocessing five-fold CV
+preprocessing,ROC_AUC_mean,,migration=keep; money=log1p; class_weight=none,ROC_AUC_mean,0.9179040653766488,preprocessing five-fold CV
+preprocessing,AP_mean,,migration=drop; money=log1p; class_weight=balanced,AP_mean,0.5834021556099594,preprocessing five-fold CV
+preprocessing,AP_sd,,migration=drop; money=log1p; class_weight=balanced,AP_sd,0.013874756520737663,preprocessing five-fold CV
+preprocessing,ROC_AUC_mean,,migration=drop; money=log1p; class_weight=balanced,ROC_AUC_mean,0.9159125802450024,preprocessing five-fold CV
+preprocessing,AP_mean,,migration=keep; money=log1p; class_weight=balanced,AP_mean,0.583385237061423,preprocessing five-fold CV
+preprocessing,AP_sd,,migration=keep; money=log1p; class_weight=balanced,AP_sd,0.013331262000861318,preprocessing five-fold CV
+preprocessing,ROC_AUC_mean,,migration=keep; money=log1p; class_weight=balanced,ROC_AUC_mean,0.9154979942973599,preprocessing five-fold CV

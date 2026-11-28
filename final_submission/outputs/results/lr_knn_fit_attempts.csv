@@ -1,0 +1,163 @@
+context,model,max_iter,seconds,convergence_warning
+initial/Logistic Regression/k=5/fold=1/params=None,Logistic Regression,100.0,0.01579795777797699,False
+initial/Logistic Regression/k=5/fold=2/params=None,Logistic Regression,100.0,0.012269166298210621,False
+initial/Logistic Regression/k=5/fold=3/params=None,Logistic Regression,100.0,0.013701540883630514,False
+initial/Logistic Regression/k=5/fold=4/params=None,Logistic Regression,100.0,0.015368790831416845,False
+initial/Logistic Regression/k=5/fold=5/params=None,Logistic Regression,100.0,0.011104915756732225,False
+initial/Logistic Regression/k=10/fold=1/params=None,Logistic Regression,100.0,0.024084375239908695,False
+initial/Logistic Regression/k=10/fold=2/params=None,Logistic Regression,100.0,0.02430199971422553,False
+initial/Logistic Regression/k=10/fold=3/params=None,Logistic Regression,100.0,0.01808224990963936,False
+initial/Logistic Regression/k=10/fold=4/params=None,Logistic Regression,100.0,0.022136750165373087,False
+initial/Logistic Regression/k=10/fold=5/params=None,Logistic Regression,100.0,0.016748500056564808,False
+initial/Logistic Regression/k=15/fold=1/params=None,Logistic Regression,100.0,0.02749112481251359,False
+initial/Logistic Regression/k=15/fold=2/params=None,Logistic Regression,100.0,0.030763958115130663,False
+initial/Logistic Regression/k=15/fold=3/params=None,Logistic Regression,100.0,0.02941608289256692,False
+initial/Logistic Regression/k=15/fold=4/params=None,Logistic Regression,100.0,0.032826708629727364,False
+initial/Logistic Regression/k=15/fold=5/params=None,Logistic Regression,100.0,0.04879241622984409,False
+initial/Logistic Regression/k=17/fold=1/params=None,Logistic Regression,100.0,0.03832504199817777,False
+initial/Logistic Regression/k=17/fold=2/params=None,Logistic Regression,100.0,0.04671216616407037,False
+initial/Logistic Regression/k=17/fold=3/params=None,Logistic Regression,100.0,0.034903416875749826,False
+initial/Logistic Regression/k=17/fold=4/params=None,Logistic Regression,100.0,0.03688299981877208,False
+initial/Logistic Regression/k=17/fold=5/params=None,Logistic Regression,100.0,0.04512645769864321,False
+initial/Logistic Regression/k=20/fold=1/params=None,Logistic Regression,100.0,0.0548334582708776,False
+initial/Logistic Regression/k=20/fold=2/params=None,Logistic Regression,100.0,0.05704737501218915,False
+initial/Logistic Regression/k=20/fold=3/params=None,Logistic Regression,100.0,0.05825337488204241,False
+initial/Logistic Regression/k=20/fold=4/params=None,Logistic Regression,100.0,0.05363104213029146,False
+initial/Logistic Regression/k=20/fold=5/params=None,Logistic Regression,100.0,0.046674958895891905,False
+initial/Logistic Regression/k=25/fold=1/params=None,Logistic Regression,100.0,0.07224145904183388,False
+initial/Logistic Regression/k=25/fold=2/params=None,Logistic Regression,100.0,0.07862429181113839,False
+initial/Logistic Regression/k=25/fold=3/params=None,Logistic Regression,100.0,0.0729294577613473,False
+initial/Logistic Regression/k=25/fold=4/params=None,Logistic Regression,100.0,0.09718683315441012,False
+initial/Logistic Regression/k=25/fold=5/params=None,Logistic Regression,100.0,0.059532416984438896,False
+initial/Logistic Regression/k=33/fold=1/params=None,Logistic Regression,100.0,0.07443654211238027,False
+initial/Logistic Regression/k=33/fold=2/params=None,Logistic Regression,100.0,0.0853909170255065,False
+initial/Logistic Regression/k=33/fold=3/params=None,Logistic Regression,100.0,0.09088324988260865,False
+initial/Logistic Regression/k=33/fold=4/params=None,Logistic Regression,100.0,0.09053899999707937,False
+initial/Logistic Regression/k=33/fold=5/params=None,Logistic Regression,100.0,0.09085433324798942,False
+initial/k-NN/k=5/fold=1/params=None,k-NN,,0.0008922908455133438,False
+initial/k-NN/k=5/fold=2/params=None,k-NN,,0.0009745829738676548,False
+initial/k-NN/k=5/fold=3/params=None,k-NN,,0.0007597501389682293,False
+initial/k-NN/k=5/fold=4/params=None,k-NN,,0.0006566671654582024,False
+initial/k-NN/k=5/fold=5/params=None,k-NN,,0.0006637079641222954,False
+initial/k-NN/k=10/fold=1/params=None,k-NN,,0.0010980418883264065,False
+initial/k-NN/k=10/fold=2/params=None,k-NN,,0.0013224170543253422,False
+initial/k-NN/k=10/fold=3/params=None,k-NN,,0.0007562092505395412,False
+initial/k-NN/k=10/fold=4/params=None,k-NN,,0.0007638749666512012,False
+initial/k-NN/k=10/fold=5/params=None,k-NN,,0.0007327920757234097,False
+initial/k-NN/k=15/fold=1/params=None,k-NN,,0.0009142919443547726,False
+initial/k-NN/k=15/fold=2/params=None,k-NN,,0.00077804084867239,False
+initial/k-NN/k=15/fold=3/params=None,k-NN,,0.0007947501726448536,False
+initial/k-NN/k=15/fold=4/params=None,k-NN,,0.0010021673515439034,False
+initial/k-NN/k=15/fold=5/params=None,k-NN,,0.0007847496308386326,False
+initial/k-NN/k=17/fold=1/params=None,k-NN,,0.000990457832813263,False
+initial/k-NN/k=17/fold=2/params=None,k-NN,,0.0007903329096734524,False
+initial/k-NN/k=17/fold=3/params=None,k-NN,,0.0010479157790541649,False
+initial/k-NN/k=17/fold=4/params=None,k-NN,,0.000803791917860508,False
+initial/k-NN/k=17/fold=5/params=None,k-NN,,0.001050999853760004,False
+initial/k-NN/k=20/fold=1/params=None,k-NN,,0.0009224577806890011,False
+initial/k-NN/k=20/fold=2/params=None,k-NN,,0.0012888330966234207,False
+initial/k-NN/k=20/fold=3/params=None,k-NN,,0.0008266670629382133,False
+initial/k-NN/k=20/fold=4/params=None,k-NN,,0.0008508749306201935,False
+initial/k-NN/k=20/fold=5/params=None,k-NN,,0.0009676250629127026,False
+initial/k-NN/k=25/fold=1/params=None,k-NN,,0.001063124742358923,False
+initial/k-NN/k=25/fold=2/params=None,k-NN,,0.0015275422483682632,False
+initial/k-NN/k=25/fold=3/params=None,k-NN,,0.0009512500837445259,False
+initial/k-NN/k=25/fold=4/params=None,k-NN,,0.0012590419501066208,False
+initial/k-NN/k=25/fold=5/params=None,k-NN,,0.001016208902001381,False
+initial/k-NN/k=33/fold=1/params=None,k-NN,,0.0010205409489572048,False
+initial/k-NN/k=33/fold=2/params=None,k-NN,,0.0019736657850444317,False
+initial/k-NN/k=33/fold=3/params=None,k-NN,,0.0018112920224666595,False
+initial/k-NN/k=33/fold=4/params=None,k-NN,,0.0011357907205820084,False
+initial/k-NN/k=33/fold=5/params=None,k-NN,,0.0010094582103192806,False
+tuning/Logistic Regression/k=17/fold=1/params={'C': 0.01},Logistic Regression,100.0,0.0197075423784554,False
+tuning/Logistic Regression/k=17/fold=2/params={'C': 0.01},Logistic Regression,100.0,0.0170562076382339,False
+tuning/Logistic Regression/k=17/fold=3/params={'C': 0.01},Logistic Regression,100.0,0.017439750023186207,False
+tuning/Logistic Regression/k=17/fold=4/params={'C': 0.01},Logistic Regression,100.0,0.01778662484139204,False
+tuning/Logistic Regression/k=17/fold=5/params={'C': 0.01},Logistic Regression,100.0,0.01651437534019351,False
+tuning/Logistic Regression/k=17/fold=1/params={'C': 0.1},Logistic Regression,100.0,0.04062545904889703,False
+tuning/Logistic Regression/k=17/fold=2/params={'C': 0.1},Logistic Regression,100.0,0.036442582961171865,False
+tuning/Logistic Regression/k=17/fold=3/params={'C': 0.1},Logistic Regression,100.0,0.035037708934396505,False
+tuning/Logistic Regression/k=17/fold=4/params={'C': 0.1},Logistic Regression,100.0,0.03445674991235137,False
+tuning/Logistic Regression/k=17/fold=5/params={'C': 0.1},Logistic Regression,100.0,0.03432712471112609,False
+tuning/Logistic Regression/k=17/fold=1/params={'C': 1},Logistic Regression,100.0,0.034976750146597624,False
+tuning/Logistic Regression/k=17/fold=2/params={'C': 1},Logistic Regression,100.0,0.044690707698464394,False
+tuning/Logistic Regression/k=17/fold=3/params={'C': 1},Logistic Regression,100.0,0.033188875298947096,False
+tuning/Logistic Regression/k=17/fold=4/params={'C': 1},Logistic Regression,100.0,0.04006908321753144,False
+tuning/Logistic Regression/k=17/fold=5/params={'C': 1},Logistic Regression,100.0,0.04560012510046363,False
+tuning/Logistic Regression/k=17/fold=1/params={'C': 10},Logistic Regression,200.0,0.05167166609317064,False
+tuning/Logistic Regression/k=17/fold=2/params={'C': 10},Logistic Regression,200.0,0.04268437484279275,False
+tuning/Logistic Regression/k=17/fold=3/params={'C': 10},Logistic Regression,200.0,0.03900754218921065,False
+tuning/Logistic Regression/k=17/fold=4/params={'C': 10},Logistic Regression,200.0,0.04763945937156677,False
+tuning/Logistic Regression/k=17/fold=5/params={'C': 10},Logistic Regression,200.0,0.039508165791630745,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 5, 'weights': 'uniform'}",k-NN,,0.0008594579994678497,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 5, 'weights': 'uniform'}",k-NN,,0.0008052089251577854,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 5, 'weights': 'uniform'}",k-NN,,0.0008036671206355095,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 5, 'weights': 'uniform'}",k-NN,,0.0009196251630783081,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 5, 'weights': 'uniform'}",k-NN,,0.0007874169386923313,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 5, 'weights': 'distance'}",k-NN,,0.0007950002327561378,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 5, 'weights': 'distance'}",k-NN,,0.0007999581284821033,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 5, 'weights': 'distance'}",k-NN,,0.000793874729424715,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 5, 'weights': 'distance'}",k-NN,,0.0007792501710355282,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 5, 'weights': 'distance'}",k-NN,,0.0008269157260656357,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 15, 'weights': 'uniform'}",k-NN,,0.0007804995402693748,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 15, 'weights': 'uniform'}",k-NN,,0.0008001248352229595,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 15, 'weights': 'uniform'}",k-NN,,0.0012584580108523369,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 15, 'weights': 'uniform'}",k-NN,,0.0007767076604068279,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 15, 'weights': 'uniform'}",k-NN,,0.0007912502624094486,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 15, 'weights': 'distance'}",k-NN,,0.0007818751037120819,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 15, 'weights': 'distance'}",k-NN,,0.0008738753385841846,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 15, 'weights': 'distance'}",k-NN,,0.0007610837928950787,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 15, 'weights': 'distance'}",k-NN,,0.0008195838890969753,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 15, 'weights': 'distance'}",k-NN,,0.0008551250211894512,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 31, 'weights': 'uniform'}",k-NN,,0.0007766252383589745,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 31, 'weights': 'uniform'}",k-NN,,0.0008457908406853676,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 31, 'weights': 'uniform'}",k-NN,,0.0008866246789693832,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 31, 'weights': 'uniform'}",k-NN,,0.000841749832034111,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 31, 'weights': 'uniform'}",k-NN,,0.0008167088963091373,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 31, 'weights': 'distance'}",k-NN,,0.0008467077277600765,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 31, 'weights': 'distance'}",k-NN,,0.0009417077526450157,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 31, 'weights': 'distance'}",k-NN,,0.000824333168566227,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 31, 'weights': 'distance'}",k-NN,,0.0008946661837399006,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 31, 'weights': 'distance'}",k-NN,,0.0007867501117289066,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 51, 'weights': 'uniform'}",k-NN,,0.000777125358581543,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 51, 'weights': 'uniform'}",k-NN,,0.0007759998552501202,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 51, 'weights': 'uniform'}",k-NN,,0.0008711251430213451,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 51, 'weights': 'uniform'}",k-NN,,0.0007869997061789036,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 51, 'weights': 'uniform'}",k-NN,,0.0007849591784179211,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 51, 'weights': 'distance'}",k-NN,,0.0009679589420557022,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 51, 'weights': 'distance'}",k-NN,,0.0009954585693776608,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 51, 'weights': 'distance'}",k-NN,,0.0007696673274040222,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 51, 'weights': 'distance'}",k-NN,,0.0009796670638024807,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 51, 'weights': 'distance'}",k-NN,,0.0008020419627428055,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 71, 'weights': 'uniform'}",k-NN,,0.000777458306401968,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 71, 'weights': 'uniform'}",k-NN,,0.0007914579473435879,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 71, 'weights': 'uniform'}",k-NN,,0.000916541088372469,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 71, 'weights': 'uniform'}",k-NN,,0.0009147911332547665,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 71, 'weights': 'uniform'}",k-NN,,0.000775500200688839,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 71, 'weights': 'distance'}",k-NN,,0.0010102498345077038,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 71, 'weights': 'distance'}",k-NN,,0.0007682917639613152,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 71, 'weights': 'distance'}",k-NN,,0.0007573338225483894,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 71, 'weights': 'distance'}",k-NN,,0.0007769581861793995,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 71, 'weights': 'distance'}",k-NN,,0.0007775831036269665,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 101, 'weights': 'uniform'}",k-NN,,0.0007692077197134495,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 101, 'weights': 'uniform'}",k-NN,,0.0007948754355311394,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 101, 'weights': 'uniform'}",k-NN,,0.0007606251165270805,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 101, 'weights': 'uniform'}",k-NN,,0.000783833209425211,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 101, 'weights': 'uniform'}",k-NN,,0.0007943329401314259,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 101, 'weights': 'distance'}",k-NN,,0.0007740831933915615,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 101, 'weights': 'distance'}",k-NN,,0.001198500394821167,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 101, 'weights': 'distance'}",k-NN,,0.0007564579136669636,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 101, 'weights': 'distance'}",k-NN,,0.0008089169859886169,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 101, 'weights': 'distance'}",k-NN,,0.0007934579625725746,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 151, 'weights': 'uniform'}",k-NN,,0.0008001658134162426,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 151, 'weights': 'uniform'}",k-NN,,0.0007750829681754112,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 151, 'weights': 'uniform'}",k-NN,,0.0007949587889015675,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 151, 'weights': 'uniform'}",k-NN,,0.0008835829794406891,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 151, 'weights': 'uniform'}",k-NN,,0.0007847077213227749,False
+"tuning/k-NN/k=17/fold=1/params={'n_neighbors': 151, 'weights': 'distance'}",k-NN,,0.0007747500203549862,False
+"tuning/k-NN/k=17/fold=2/params={'n_neighbors': 151, 'weights': 'distance'}",k-NN,,0.0007834169082343578,False
+"tuning/k-NN/k=17/fold=3/params={'n_neighbors': 151, 'weights': 'distance'}",k-NN,,0.001001083292067051,False
+"tuning/k-NN/k=17/fold=4/params={'n_neighbors': 151, 'weights': 'distance'}",k-NN,,0.0009816251695156097,False
+"tuning/k-NN/k=17/fold=5/params={'n_neighbors': 151, 'weights': 'distance'}",k-NN,,0.0007833749987185001,False
+final/Logistic Regression,Logistic Regression,100.0,0.23127912497147918,False
+final/k-NN,k-NN,,0.004011167213320732,False

@@ -4,3 +4,5 @@ data/processed/
 __pycache__/
 .DS_Store
 .venv/
+final_submission/data/
+final_submission_Nagano.zip
