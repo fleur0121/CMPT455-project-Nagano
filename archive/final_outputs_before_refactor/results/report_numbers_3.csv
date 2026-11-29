@@ -1,0 +1,409 @@
+section,item,model,condition,metric,value,source
+clustering,optimal k,K-Means,Silhouette,k,3,clustering scores k=2..10
+clustering,optimal score,K-Means,Silhouette,Silhouette,0.17204473648884436,clustering scores k=2..10
+clustering,optimal k,K-Means,Calinski_Harabasz,k,2,clustering scores k=2..10
+clustering,optimal score,K-Means,Calinski_Harabasz,Calinski_Harabasz,1781.0918397101414,clustering scores k=2..10
+clustering,optimal k,K-Means,Davies_Bouldin,k,4,clustering scores k=2..10
+clustering,optimal score,K-Means,Davies_Bouldin,Davies_Bouldin,1.6693179981683408,clustering scores k=2..10
+clustering,optimal k,Ward,Silhouette,k,6,clustering scores k=2..10
+clustering,optimal score,Ward,Silhouette,Silhouette,0.17628870045222148,clustering scores k=2..10
+clustering,optimal k,Ward,Calinski_Harabasz,k,2,clustering scores k=2..10
+clustering,optimal score,Ward,Calinski_Harabasz,Calinski_Harabasz,1663.0296139037837,clustering scores k=2..10
+clustering,optimal k,Ward,Davies_Bouldin,k,6,clustering scores k=2..10
+clustering,optimal score,Ward,Davies_Bouldin,Davies_Bouldin,1.3434925944375227,clustering scores k=2..10
+clustering,common k,K-Means; Ward,top-three Silhouette overlap,k,4,smallest common top-three k
+cluster k=4,count,K-Means,k=4; cluster=0,count,6095,cluster assignments and original training features
+cluster k=4,high_income_rate,K-Means,k=4; cluster=0,high_income_rate,0.12354388843314192,cluster assignments and original training features
+cluster k=4,age_mean,K-Means,k=4; cluster=0,age_mean,38.79146841673503,cluster assignments and original training features
+cluster k=4,wage_per_hour_mean,K-Means,k=4; cluster=0,wage_per_hour_mean,2.391960623461854,cluster assignments and original training features
+cluster k=4,capital_gains_mean,K-Means,k=4; cluster=0,capital_gains_mean,431.7967186218212,cluster assignments and original training features
+cluster k=4,capital_losses_mean,K-Means,k=4; cluster=0,capital_losses_mean,69.90385561936013,cluster assignments and original training features
+cluster k=4,dividends_from_stocks_mean,K-Means,k=4; cluster=0,dividends_from_stocks_mean,202.61542247744052,cluster assignments and original training features
+cluster k=4,num_persons_worked_for_employer_mean,K-Means,k=4; cluster=0,num_persons_worked_for_employer_mean,3.690401968826907,cluster assignments and original training features
+cluster k=4,weeks_worked_in_year_mean,K-Means,k=4; cluster=0,weeks_worked_in_year_mean,45.4667760459393,cluster assignments and original training features
+cluster k=4,count,K-Means,k=4; cluster=1,count,685,cluster assignments and original training features
+cluster k=4,high_income_rate,K-Means,k=4; cluster=1,high_income_rate,0.04525547445255475,cluster assignments and original training features
+cluster k=4,age_mean,K-Means,k=4; cluster=1,age_mean,37.73576642335767,cluster assignments and original training features
+cluster k=4,wage_per_hour_mean,K-Means,k=4; cluster=1,wage_per_hour_mean,1040.1445255474453,cluster assignments and original training features
+cluster k=4,capital_gains_mean,K-Means,k=4; cluster=1,capital_gains_mean,297.95182481751823,cluster assignments and original training features
+cluster k=4,capital_losses_mean,K-Means,k=4; cluster=1,capital_losses_mean,34.95912408759124,cluster assignments and original training features
+cluster k=4,dividends_from_stocks_mean,K-Means,k=4; cluster=1,dividends_from_stocks_mean,140.55328467153285,cluster assignments and original training features
+cluster k=4,num_persons_worked_for_employer_mean,K-Means,k=4; cluster=1,num_persons_worked_for_employer_mean,4.135766423357664,cluster assignments and original training features
+cluster k=4,weeks_worked_in_year_mean,K-Means,k=4; cluster=1,weeks_worked_in_year_mean,46.33576642335766,cluster assignments and original training features
+cluster k=4,count,K-Means,k=4; cluster=2,count,3199,cluster assignments and original training features
+cluster k=4,high_income_rate,K-Means,k=4; cluster=2,high_income_rate,0.018443263519849953,cluster assignments and original training features
+cluster k=4,age_mean,K-Means,k=4; cluster=2,age_mean,57.61956861519225,cluster assignments and original training features
+cluster k=4,wage_per_hour_mean,K-Means,k=4; cluster=2,wage_per_hour_mean,0.7549234135667396,cluster assignments and original training features
+cluster k=4,capital_gains_mean,K-Means,k=4; cluster=2,capital_gains_mean,155.58487027196,cluster assignments and original training features
+cluster k=4,capital_losses_mean,K-Means,k=4; cluster=2,capital_losses_mean,16.421694279462333,cluster assignments and original training features
+cluster k=4,dividends_from_stocks_mean,K-Means,k=4; cluster=2,dividends_from_stocks_mean,472.69490465770554,cluster assignments and original training features
+cluster k=4,num_persons_worked_for_employer_mean,K-Means,k=4; cluster=2,num_persons_worked_for_employer_mean,0.28290090653329164,cluster assignments and original training features
+cluster k=4,weeks_worked_in_year_mean,K-Means,k=4; cluster=2,weeks_worked_in_year_mean,1.503907471084714,cluster assignments and original training features
+cluster k=4,count,K-Means,k=4; cluster=3,count,21,cluster assignments and original training features
+cluster k=4,high_income_rate,K-Means,k=4; cluster=3,high_income_rate,0.8571428571428571,cluster assignments and original training features
+cluster k=4,age_mean,K-Means,k=4; cluster=3,age_mean,45.61904761904762,cluster assignments and original training features
+cluster k=4,wage_per_hour_mean,K-Means,k=4; cluster=3,wage_per_hour_mean,0.0,cluster assignments and original training features
+cluster k=4,capital_gains_mean,K-Means,k=4; cluster=3,capital_gains_mean,99999.0,cluster assignments and original training features
+cluster k=4,capital_losses_mean,K-Means,k=4; cluster=3,capital_losses_mean,0.0,cluster assignments and original training features
+cluster k=4,dividends_from_stocks_mean,K-Means,k=4; cluster=3,dividends_from_stocks_mean,3670.3809523809523,cluster assignments and original training features
+cluster k=4,num_persons_worked_for_employer_mean,K-Means,k=4; cluster=3,num_persons_worked_for_employer_mean,3.238095238095238,cluster assignments and original training features
+cluster k=4,weeks_worked_in_year_mean,K-Means,k=4; cluster=3,weeks_worked_in_year_mean,48.0,cluster assignments and original training features
+cluster k=4,count,Ward,k=4; cluster=0,count,6144,cluster assignments and original training features
+cluster k=4,high_income_rate,Ward,k=4; cluster=0,high_income_rate,0.11165364583333333,cluster assignments and original training features
+cluster k=4,age_mean,Ward,k=4; cluster=0,age_mean,38.8779296875,cluster assignments and original training features
+cluster k=4,wage_per_hour_mean,Ward,k=4; cluster=0,wage_per_hour_mean,115.23958333333333,cluster assignments and original training features
+cluster k=4,capital_gains_mean,Ward,k=4; cluster=0,capital_gains_mean,434.4288736979167,cluster assignments and original training features
+cluster k=4,capital_losses_mean,Ward,k=4; cluster=0,capital_losses_mean,0.10172526041666667,cluster assignments and original training features
+cluster k=4,dividends_from_stocks_mean,Ward,k=4; cluster=0,dividends_from_stocks_mean,94.11263020833333,cluster assignments and original training features
+cluster k=4,num_persons_worked_for_employer_mean,Ward,k=4; cluster=0,num_persons_worked_for_employer_mean,3.78662109375,cluster assignments and original training features
+cluster k=4,weeks_worked_in_year_mean,Ward,k=4; cluster=0,weeks_worked_in_year_mean,46.73583984375,cluster assignments and original training features
+cluster k=4,count,Ward,k=4; cluster=1,count,3573,cluster assignments and original training features
+cluster k=4,high_income_rate,Ward,k=4; cluster=1,high_income_rate,0.021270640917996082,cluster assignments and original training features
+cluster k=4,age_mean,Ward,k=4; cluster=1,age_mean,54.85278477469913,cluster assignments and original training features
+cluster k=4,wage_per_hour_mean,Ward,k=4; cluster=1,wage_per_hour_mean,1.1474951021550517,cluster assignments and original training features
+cluster k=4,capital_gains_mean,Ward,k=4; cluster=1,capital_gains_mean,185.97341169885252,cluster assignments and original training features
+cluster k=4,capital_losses_mean,Ward,k=4; cluster=1,capital_losses_mean,0.8611810803246571,cluster assignments and original training features
+cluster k=4,dividends_from_stocks_mean,Ward,k=4; cluster=1,dividends_from_stocks_mean,498.3238175202911,cluster assignments and original training features
+cluster k=4,num_persons_worked_for_employer_mean,Ward,k=4; cluster=1,num_persons_worked_for_employer_mean,0.5684298908480269,cluster assignments and original training features
+cluster k=4,weeks_worked_in_year_mean,Ward,k=4; cluster=1,weeks_worked_in_year_mean,4.265043380912399,cluster assignments and original training features
+cluster k=4,count,Ward,k=4; cluster=2,count,262,cluster assignments and original training features
+cluster k=4,high_income_rate,Ward,k=4; cluster=2,high_income_rate,0.30916030534351147,cluster assignments and original training features
+cluster k=4,age_mean,Ward,k=4; cluster=2,age_mean,44.8587786259542,cluster assignments and original training features
+cluster k=4,wage_per_hour_mean,Ward,k=4; cluster=2,wage_per_hour_mean,66.26335877862596,cluster assignments and original training features
+cluster k=4,capital_gains_mean,Ward,k=4; cluster=2,capital_gains_mean,0.0,cluster assignments and original training features
+cluster k=4,capital_losses_mean,Ward,k=4; cluster=2,capital_losses_mean,1903.9770992366412,cluster assignments and original training features
+cluster k=4,dividends_from_stocks_mean,Ward,k=4; cluster=2,dividends_from_stocks_mean,1849.7404580152672,cluster assignments and original training features
+cluster k=4,num_persons_worked_for_employer_mean,Ward,k=4; cluster=2,num_persons_worked_for_employer_mean,3.568702290076336,cluster assignments and original training features
+cluster k=4,weeks_worked_in_year_mean,Ward,k=4; cluster=2,weeks_worked_in_year_mean,43.08015267175573,cluster assignments and original training features
+cluster k=4,count,Ward,k=4; cluster=3,count,21,cluster assignments and original training features
+cluster k=4,high_income_rate,Ward,k=4; cluster=3,high_income_rate,0.8571428571428571,cluster assignments and original training features
+cluster k=4,age_mean,Ward,k=4; cluster=3,age_mean,45.61904761904762,cluster assignments and original training features
+cluster k=4,wage_per_hour_mean,Ward,k=4; cluster=3,wage_per_hour_mean,0.0,cluster assignments and original training features
+cluster k=4,capital_gains_mean,Ward,k=4; cluster=3,capital_gains_mean,99999.0,cluster assignments and original training features
+cluster k=4,capital_losses_mean,Ward,k=4; cluster=3,capital_losses_mean,0.0,cluster assignments and original training features
+cluster k=4,dividends_from_stocks_mean,Ward,k=4; cluster=3,dividends_from_stocks_mean,3670.3809523809523,cluster assignments and original training features
+cluster k=4,num_persons_worked_for_employer_mean,Ward,k=4; cluster=3,num_persons_worked_for_employer_mean,3.238095238095238,cluster assignments and original training features
+cluster k=4,weeks_worked_in_year_mean,Ward,k=4; cluster=3,weeks_worked_in_year_mean,48.0,cluster assignments and original training features
+purity,min,K-Means,,min,0.9139,cluster purity k=2..10
+purity,max,K-Means,,max,0.9164,cluster purity k=2..10
+purity,min,Ward,,min,0.9139,cluster purity k=2..10
+purity,max,Ward,,max,0.9158,cluster purity k=2..10
+clustering,single cluster purity,,"10,000 rows",purity,0.9139,majority income class
+outlier removals,removed_count,,condition=No removal; fold=1,removed_count,0,lof training-only detector
+outlier removals,removed_fraction,,condition=No removal; fold=1,removed_fraction,0.0,lof training-only detector
+outlier removals,training_high_income_rate,,condition=No removal; fold=1,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=No removal; fold=1,removed_high_income_rate,nan,lof training-only detector
+outlier removals,removed_count,,condition=No removal; fold=2,removed_count,0,lof training-only detector
+outlier removals,removed_fraction,,condition=No removal; fold=2,removed_fraction,0.0,lof training-only detector
+outlier removals,training_high_income_rate,,condition=No removal; fold=2,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=No removal; fold=2,removed_high_income_rate,nan,lof training-only detector
+outlier removals,removed_count,,condition=No removal; fold=3,removed_count,0,lof training-only detector
+outlier removals,removed_fraction,,condition=No removal; fold=3,removed_fraction,0.0,lof training-only detector
+outlier removals,training_high_income_rate,,condition=No removal; fold=3,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=No removal; fold=3,removed_high_income_rate,nan,lof training-only detector
+outlier removals,removed_count,,condition=No removal; fold=4,removed_count,0,lof training-only detector
+outlier removals,removed_fraction,,condition=No removal; fold=4,removed_fraction,0.0,lof training-only detector
+outlier removals,training_high_income_rate,,condition=No removal; fold=4,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=No removal; fold=4,removed_high_income_rate,nan,lof training-only detector
+outlier removals,removed_count,,condition=No removal; fold=5,removed_count,0,lof training-only detector
+outlier removals,removed_fraction,,condition=No removal; fold=5,removed_fraction,0.0,lof training-only detector
+outlier removals,training_high_income_rate,,condition=No removal; fold=5,training_high_income_rate,0.08616666666666667,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=No removal; fold=5,removed_high_income_rate,nan,lof training-only detector
+outlier removals,removed_count,,condition=LOF 1%; fold=1,removed_count,240,lof training-only detector
+outlier removals,removed_fraction,,condition=LOF 1%; fold=1,removed_fraction,0.01,lof training-only detector
+outlier removals,training_high_income_rate,,condition=LOF 1%; fold=1,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=LOF 1%; fold=1,removed_high_income_rate,0.0,lof training-only detector
+outlier removals,removed_count,,condition=LOF 1%; fold=2,removed_count,240,lof training-only detector
+outlier removals,removed_fraction,,condition=LOF 1%; fold=2,removed_fraction,0.01,lof training-only detector
+outlier removals,training_high_income_rate,,condition=LOF 1%; fold=2,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=LOF 1%; fold=2,removed_high_income_rate,0.0,lof training-only detector
+outlier removals,removed_count,,condition=LOF 1%; fold=3,removed_count,240,lof training-only detector
+outlier removals,removed_fraction,,condition=LOF 1%; fold=3,removed_fraction,0.01,lof training-only detector
+outlier removals,training_high_income_rate,,condition=LOF 1%; fold=3,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=LOF 1%; fold=3,removed_high_income_rate,0.0,lof training-only detector
+outlier removals,removed_count,,condition=LOF 1%; fold=4,removed_count,240,lof training-only detector
+outlier removals,removed_fraction,,condition=LOF 1%; fold=4,removed_fraction,0.01,lof training-only detector
+outlier removals,training_high_income_rate,,condition=LOF 1%; fold=4,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=LOF 1%; fold=4,removed_high_income_rate,0.0,lof training-only detector
+outlier removals,removed_count,,condition=LOF 1%; fold=5,removed_count,240,lof training-only detector
+outlier removals,removed_fraction,,condition=LOF 1%; fold=5,removed_fraction,0.01,lof training-only detector
+outlier removals,training_high_income_rate,,condition=LOF 1%; fold=5,training_high_income_rate,0.08616666666666667,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=LOF 1%; fold=5,removed_high_income_rate,0.0,lof training-only detector
+outlier removals,removed_count,,condition=LOF 5%; fold=1,removed_count,1200,lof training-only detector
+outlier removals,removed_fraction,,condition=LOF 5%; fold=1,removed_fraction,0.05,lof training-only detector
+outlier removals,training_high_income_rate,,condition=LOF 5%; fold=1,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=LOF 5%; fold=1,removed_high_income_rate,0.011666666666666667,lof training-only detector
+outlier removals,removed_count,,condition=LOF 5%; fold=2,removed_count,1200,lof training-only detector
+outlier removals,removed_fraction,,condition=LOF 5%; fold=2,removed_fraction,0.05,lof training-only detector
+outlier removals,training_high_income_rate,,condition=LOF 5%; fold=2,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=LOF 5%; fold=2,removed_high_income_rate,0.0125,lof training-only detector
+outlier removals,removed_count,,condition=LOF 5%; fold=3,removed_count,1200,lof training-only detector
+outlier removals,removed_fraction,,condition=LOF 5%; fold=3,removed_fraction,0.05,lof training-only detector
+outlier removals,training_high_income_rate,,condition=LOF 5%; fold=3,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=LOF 5%; fold=3,removed_high_income_rate,0.015,lof training-only detector
+outlier removals,removed_count,,condition=LOF 5%; fold=4,removed_count,1200,lof training-only detector
+outlier removals,removed_fraction,,condition=LOF 5%; fold=4,removed_fraction,0.05,lof training-only detector
+outlier removals,training_high_income_rate,,condition=LOF 5%; fold=4,training_high_income_rate,0.086125,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=LOF 5%; fold=4,removed_high_income_rate,0.016666666666666666,lof training-only detector
+outlier removals,removed_count,,condition=LOF 5%; fold=5,removed_count,1200,lof training-only detector
+outlier removals,removed_fraction,,condition=LOF 5%; fold=5,removed_fraction,0.05,lof training-only detector
+outlier removals,training_high_income_rate,,condition=LOF 5%; fold=5,training_high_income_rate,0.08616666666666667,lof training-only detector
+outlier removals,removed_high_income_rate,,condition=LOF 5%; fold=5,removed_high_income_rate,0.0175,lof training-only detector
+removed money,mean,,condition=LOF 1%; fold=1; feature=wage_per_hour,mean,0.0,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=1; feature=capital_gains,mean,17.2375,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=1; feature=capital_losses,mean,0.0,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=1; feature=dividends_from_stocks,mean,49.47083333333333,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=2; feature=wage_per_hour,mean,0.0,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=2; feature=capital_gains,mean,12.35,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=2; feature=capital_losses,mean,0.0,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=2; feature=dividends_from_stocks,mean,98.89166666666667,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=3; feature=wage_per_hour,mean,0.0,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=3; feature=capital_gains,mean,4.8875,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=3; feature=capital_losses,mean,0.0,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=3; feature=dividends_from_stocks,mean,85.41666666666667,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=4; feature=wage_per_hour,mean,0.0,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=4; feature=capital_gains,mean,18.908333333333335,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=4; feature=capital_losses,mean,0.0,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=4; feature=dividends_from_stocks,mean,55.1875,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=5; feature=wage_per_hour,mean,0.0,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=5; feature=capital_gains,mean,17.2375,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=5; feature=capital_losses,mean,0.0,lof removed training rows
+removed money,mean,,condition=LOF 1%; fold=5; feature=dividends_from_stocks,mean,94.425,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=1; feature=wage_per_hour,mean,14.333333333333334,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=1; feature=capital_gains,mean,293.81166666666667,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=1; feature=capital_losses,mean,3.5425,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=1; feature=dividends_from_stocks,mean,357.775,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=2; feature=wage_per_hour,mean,21.0,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=2; feature=capital_gains,mean,243.22083333333333,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=2; feature=capital_losses,mean,4.2675,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=2; feature=dividends_from_stocks,mean,428.825,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=3; feature=wage_per_hour,mean,29.079166666666666,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=3; feature=capital_gains,mean,303.49833333333333,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=3; feature=capital_losses,mean,6.413333333333333,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=3; feature=dividends_from_stocks,mean,627.7408333333333,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=4; feature=wage_per_hour,mean,20.916666666666668,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=4; feature=capital_gains,mean,244.57916666666668,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=4; feature=capital_losses,mean,10.6025,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=4; feature=dividends_from_stocks,mean,598.8658333333333,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=5; feature=wage_per_hour,mean,13.829166666666667,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=5; feature=capital_gains,mean,313.6508333333333,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=5; feature=capital_losses,mean,6.413333333333333,lof removed training rows
+removed money,mean,,condition=LOF 5%; fold=5; feature=dividends_from_stocks,mean,635.8075,lof removed training rows
+outlier AP change,AP_difference_mean,GaussianNB,condition=LOF 1%,AP_difference_mean,0.00826111772267562,paired fold differences: lof
+outlier AP change,AP_difference_sd,GaussianNB,condition=LOF 1%,AP_difference_sd,0.019994756146385823,paired fold differences: lof
+outlier AP change,AP_difference_mean,Logistic Regression,condition=LOF 1%,AP_difference_mean,-0.00013460418748378888,paired fold differences: lof
+outlier AP change,AP_difference_sd,Logistic Regression,condition=LOF 1%,AP_difference_sd,0.00028306570772896364,paired fold differences: lof
+outlier AP change,AP_difference_mean,Random Forest,condition=LOF 1%,AP_difference_mean,-0.0016130443942932616,paired fold differences: lof
+outlier AP change,AP_difference_sd,Random Forest,condition=LOF 1%,AP_difference_sd,0.0006103565179045565,paired fold differences: lof
+outlier AP change,AP_difference_mean,k-NN,condition=LOF 1%,AP_difference_mean,-0.00018380412733962626,paired fold differences: lof
+outlier AP change,AP_difference_sd,k-NN,condition=LOF 1%,AP_difference_sd,0.0004111171479897366,paired fold differences: lof
+outlier AP change,AP_difference_mean,GaussianNB,condition=LOF 5%,AP_difference_mean,0.0060380707835054285,paired fold differences: lof
+outlier AP change,AP_difference_sd,GaussianNB,condition=LOF 5%,AP_difference_sd,0.017697229103224705,paired fold differences: lof
+outlier AP change,AP_difference_mean,Logistic Regression,condition=LOF 5%,AP_difference_mean,-0.0003375603757469925,paired fold differences: lof
+outlier AP change,AP_difference_sd,Logistic Regression,condition=LOF 5%,AP_difference_sd,0.0005580101348259959,paired fold differences: lof
+outlier AP change,AP_difference_mean,Random Forest,condition=LOF 5%,AP_difference_mean,-0.0007072683512361122,paired fold differences: lof
+outlier AP change,AP_difference_sd,Random Forest,condition=LOF 5%,AP_difference_sd,0.002327352810995231,paired fold differences: lof
+outlier AP change,AP_difference_mean,k-NN,condition=LOF 5%,AP_difference_mean,-0.0015282336546308395,paired fold differences: lof
+outlier AP change,AP_difference_sd,k-NN,condition=LOF 5%,AP_difference_sd,0.002442415944292317,paired fold differences: lof
+outlier AP change,AP_difference_mean,GaussianNB,condition=No removal,AP_difference_mean,0.0,paired fold differences: lof
+outlier AP change,AP_difference_sd,GaussianNB,condition=No removal,AP_difference_sd,0.0,paired fold differences: lof
+outlier AP change,AP_difference_mean,Logistic Regression,condition=No removal,AP_difference_mean,0.0,paired fold differences: lof
+outlier AP change,AP_difference_sd,Logistic Regression,condition=No removal,AP_difference_sd,0.0,paired fold differences: lof
+outlier AP change,AP_difference_mean,Random Forest,condition=No removal,AP_difference_mean,0.0,paired fold differences: lof
+outlier AP change,AP_difference_sd,Random Forest,condition=No removal,AP_difference_sd,0.0,paired fold differences: lof
+outlier AP change,AP_difference_mean,k-NN,condition=No removal,AP_difference_mean,0.0,paired fold differences: lof
+outlier AP change,AP_difference_sd,k-NN,condition=No removal,AP_difference_sd,0.0,paired fold differences: lof
+detector timing,detector_preprocessing_seconds,,condition=No removal; fold=1,detector_preprocessing_seconds,0.0,lof fit_predict
+detector timing,detector_fit_seconds,,condition=No removal; fold=1,detector_fit_seconds,0.0,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=No removal; fold=2,detector_preprocessing_seconds,0.0,lof fit_predict
+detector timing,detector_fit_seconds,,condition=No removal; fold=2,detector_fit_seconds,0.0,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=No removal; fold=3,detector_preprocessing_seconds,0.0,lof fit_predict
+detector timing,detector_fit_seconds,,condition=No removal; fold=3,detector_fit_seconds,0.0,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=No removal; fold=4,detector_preprocessing_seconds,0.0,lof fit_predict
+detector timing,detector_fit_seconds,,condition=No removal; fold=4,detector_fit_seconds,0.0,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=No removal; fold=5,detector_preprocessing_seconds,0.0,lof fit_predict
+detector timing,detector_fit_seconds,,condition=No removal; fold=5,detector_fit_seconds,0.0,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=1,detector_preprocessing_seconds,0.09676520805805922,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 1%; fold=1,detector_fit_seconds,10.07039999961853,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=2,detector_preprocessing_seconds,0.09452458377927542,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 1%; fold=2,detector_fit_seconds,10.110301041975617,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=3,detector_preprocessing_seconds,0.09692174987867475,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 1%; fold=3,detector_fit_seconds,10.228944416157901,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=4,detector_preprocessing_seconds,0.10435662511736155,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 1%; fold=4,detector_fit_seconds,9.970299291890115,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=5,detector_preprocessing_seconds,0.09253383334726095,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 1%; fold=5,detector_fit_seconds,10.130203125067055,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=1,detector_preprocessing_seconds,0.09565991582348943,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 5%; fold=1,detector_fit_seconds,10.210322833620012,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=2,detector_preprocessing_seconds,0.09235216677188873,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 5%; fold=2,detector_fit_seconds,10.075718624982983,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=3,detector_preprocessing_seconds,0.09404958318918943,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 5%; fold=3,detector_fit_seconds,10.210503167007118,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=4,detector_preprocessing_seconds,0.09148545889183879,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 5%; fold=4,detector_fit_seconds,10.009775499813259,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=5,detector_preprocessing_seconds,0.13980670785531402,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 5%; fold=5,detector_fit_seconds,9.666811250150204,lof fit_predict
+outlier removals,removed_count,,condition=No removal; fold=1,removed_count,0,iforest training-only detector
+outlier removals,removed_fraction,,condition=No removal; fold=1,removed_fraction,0.0,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=No removal; fold=1,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=No removal; fold=1,removed_high_income_rate,nan,iforest training-only detector
+outlier removals,removed_count,,condition=No removal; fold=2,removed_count,0,iforest training-only detector
+outlier removals,removed_fraction,,condition=No removal; fold=2,removed_fraction,0.0,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=No removal; fold=2,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=No removal; fold=2,removed_high_income_rate,nan,iforest training-only detector
+outlier removals,removed_count,,condition=No removal; fold=3,removed_count,0,iforest training-only detector
+outlier removals,removed_fraction,,condition=No removal; fold=3,removed_fraction,0.0,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=No removal; fold=3,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=No removal; fold=3,removed_high_income_rate,nan,iforest training-only detector
+outlier removals,removed_count,,condition=No removal; fold=4,removed_count,0,iforest training-only detector
+outlier removals,removed_fraction,,condition=No removal; fold=4,removed_fraction,0.0,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=No removal; fold=4,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=No removal; fold=4,removed_high_income_rate,nan,iforest training-only detector
+outlier removals,removed_count,,condition=No removal; fold=5,removed_count,0,iforest training-only detector
+outlier removals,removed_fraction,,condition=No removal; fold=5,removed_fraction,0.0,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=No removal; fold=5,training_high_income_rate,0.08616666666666667,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=No removal; fold=5,removed_high_income_rate,nan,iforest training-only detector
+outlier removals,removed_count,,condition=Isolation Forest 1%; fold=1,removed_count,240,iforest training-only detector
+outlier removals,removed_fraction,,condition=Isolation Forest 1%; fold=1,removed_fraction,0.01,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=Isolation Forest 1%; fold=1,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=Isolation Forest 1%; fold=1,removed_high_income_rate,0.0625,iforest training-only detector
+outlier removals,removed_count,,condition=Isolation Forest 1%; fold=2,removed_count,240,iforest training-only detector
+outlier removals,removed_fraction,,condition=Isolation Forest 1%; fold=2,removed_fraction,0.01,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=Isolation Forest 1%; fold=2,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=Isolation Forest 1%; fold=2,removed_high_income_rate,0.0625,iforest training-only detector
+outlier removals,removed_count,,condition=Isolation Forest 1%; fold=3,removed_count,240,iforest training-only detector
+outlier removals,removed_fraction,,condition=Isolation Forest 1%; fold=3,removed_fraction,0.01,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=Isolation Forest 1%; fold=3,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=Isolation Forest 1%; fold=3,removed_high_income_rate,0.08333333333333333,iforest training-only detector
+outlier removals,removed_count,,condition=Isolation Forest 1%; fold=4,removed_count,240,iforest training-only detector
+outlier removals,removed_fraction,,condition=Isolation Forest 1%; fold=4,removed_fraction,0.01,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=Isolation Forest 1%; fold=4,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=Isolation Forest 1%; fold=4,removed_high_income_rate,0.09583333333333334,iforest training-only detector
+outlier removals,removed_count,,condition=Isolation Forest 1%; fold=5,removed_count,240,iforest training-only detector
+outlier removals,removed_fraction,,condition=Isolation Forest 1%; fold=5,removed_fraction,0.01,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=Isolation Forest 1%; fold=5,training_high_income_rate,0.08616666666666667,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=Isolation Forest 1%; fold=5,removed_high_income_rate,0.05,iforest training-only detector
+outlier removals,removed_count,,condition=Isolation Forest 5%; fold=1,removed_count,1200,iforest training-only detector
+outlier removals,removed_fraction,,condition=Isolation Forest 5%; fold=1,removed_fraction,0.05,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=Isolation Forest 5%; fold=1,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=Isolation Forest 5%; fold=1,removed_high_income_rate,0.0675,iforest training-only detector
+outlier removals,removed_count,,condition=Isolation Forest 5%; fold=2,removed_count,1200,iforest training-only detector
+outlier removals,removed_fraction,,condition=Isolation Forest 5%; fold=2,removed_fraction,0.05,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=Isolation Forest 5%; fold=2,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=Isolation Forest 5%; fold=2,removed_high_income_rate,0.06166666666666667,iforest training-only detector
+outlier removals,removed_count,,condition=Isolation Forest 5%; fold=3,removed_count,1200,iforest training-only detector
+outlier removals,removed_fraction,,condition=Isolation Forest 5%; fold=3,removed_fraction,0.05,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=Isolation Forest 5%; fold=3,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=Isolation Forest 5%; fold=3,removed_high_income_rate,0.07583333333333334,iforest training-only detector
+outlier removals,removed_count,,condition=Isolation Forest 5%; fold=4,removed_count,1200,iforest training-only detector
+outlier removals,removed_fraction,,condition=Isolation Forest 5%; fold=4,removed_fraction,0.05,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=Isolation Forest 5%; fold=4,training_high_income_rate,0.086125,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=Isolation Forest 5%; fold=4,removed_high_income_rate,0.07583333333333334,iforest training-only detector
+outlier removals,removed_count,,condition=Isolation Forest 5%; fold=5,removed_count,1200,iforest training-only detector
+outlier removals,removed_fraction,,condition=Isolation Forest 5%; fold=5,removed_fraction,0.05,iforest training-only detector
+outlier removals,training_high_income_rate,,condition=Isolation Forest 5%; fold=5,training_high_income_rate,0.08616666666666667,iforest training-only detector
+outlier removals,removed_high_income_rate,,condition=Isolation Forest 5%; fold=5,removed_high_income_rate,0.06583333333333333,iforest training-only detector
+removed money,mean,,condition=Isolation Forest 1%; fold=1; feature=wage_per_hour,mean,91.52083333333333,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=1; feature=capital_gains,mean,708.2083333333334,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=1; feature=capital_losses,mean,44.0625,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=1; feature=dividends_from_stocks,mean,75.14166666666667,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=2; feature=wage_per_hour,mean,126.95416666666667,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=2; feature=capital_gains,mean,264.15,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=2; feature=capital_losses,mean,23.941666666666666,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=2; feature=dividends_from_stocks,mean,94.19583333333334,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=3; feature=wage_per_hour,mean,138.40833333333333,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=3; feature=capital_gains,mean,1216.7791666666667,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=3; feature=capital_losses,mean,82.32916666666667,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=3; feature=dividends_from_stocks,mean,122.27083333333333,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=4; feature=wage_per_hour,mean,102.525,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=4; feature=capital_gains,mean,439.95,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=4; feature=capital_losses,mean,68.41666666666667,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=4; feature=dividends_from_stocks,mean,135.26666666666668,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=5; feature=wage_per_hour,mean,145.5625,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=5; feature=capital_gains,mean,568.6666666666666,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=5; feature=capital_losses,mean,42.07083333333333,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 1%; fold=5; feature=dividends_from_stocks,mean,40.03333333333333,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=1; feature=wage_per_hour,mean,109.20333333333333,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=1; feature=capital_gains,mean,636.5491666666667,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=1; feature=capital_losses,mean,43.11083333333333,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=1; feature=dividends_from_stocks,mean,90.3475,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=2; feature=wage_per_hour,mean,104.41,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=2; feature=capital_gains,mean,497.01416666666665,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=2; feature=capital_losses,mean,53.26166666666666,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=2; feature=dividends_from_stocks,mean,176.6625,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=3; feature=wage_per_hour,mean,120.06,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=3; feature=capital_gains,mean,784.5191666666667,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=3; feature=capital_losses,mean,64.66583333333334,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=3; feature=dividends_from_stocks,mean,222.81166666666667,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=4; feature=wage_per_hour,mean,99.62416666666667,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=4; feature=capital_gains,mean,683.5283333333333,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=4; feature=capital_losses,mean,59.5925,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=4; feature=dividends_from_stocks,mean,227.8525,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=5; feature=wage_per_hour,mean,116.04833333333333,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=5; feature=capital_gains,mean,719.9291666666667,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=5; feature=capital_losses,mean,61.104166666666664,iforest removed training rows
+removed money,mean,,condition=Isolation Forest 5%; fold=5; feature=dividends_from_stocks,mean,231.38083333333333,iforest removed training rows
+outlier AP change,AP_difference_mean,GaussianNB,condition=Isolation Forest 1%,AP_difference_mean,0.006861234519214682,paired fold differences: iforest
+outlier AP change,AP_difference_sd,GaussianNB,condition=Isolation Forest 1%,AP_difference_sd,0.017553326798214045,paired fold differences: iforest
+outlier AP change,AP_difference_mean,Logistic Regression,condition=Isolation Forest 1%,AP_difference_mean,-0.00014057690034823266,paired fold differences: iforest
+outlier AP change,AP_difference_sd,Logistic Regression,condition=Isolation Forest 1%,AP_difference_sd,0.00046599602696743386,paired fold differences: iforest
+outlier AP change,AP_difference_mean,Random Forest,condition=Isolation Forest 1%,AP_difference_mean,-0.0016541370825197577,paired fold differences: iforest
+outlier AP change,AP_difference_sd,Random Forest,condition=Isolation Forest 1%,AP_difference_sd,0.0014218128697305822,paired fold differences: iforest
+outlier AP change,AP_difference_mean,k-NN,condition=Isolation Forest 1%,AP_difference_mean,2.8074100335873096e-05,paired fold differences: iforest
+outlier AP change,AP_difference_sd,k-NN,condition=Isolation Forest 1%,AP_difference_sd,0.001134628355158693,paired fold differences: iforest
+outlier AP change,AP_difference_mean,GaussianNB,condition=Isolation Forest 5%,AP_difference_mean,-0.0006105374435539657,paired fold differences: iforest
+outlier AP change,AP_difference_sd,GaussianNB,condition=Isolation Forest 5%,AP_difference_sd,0.02296720119864661,paired fold differences: iforest
+outlier AP change,AP_difference_mean,Logistic Regression,condition=Isolation Forest 5%,AP_difference_mean,-0.00017612124698338505,paired fold differences: iforest
+outlier AP change,AP_difference_sd,Logistic Regression,condition=Isolation Forest 5%,AP_difference_sd,0.00027209345444970703,paired fold differences: iforest
+outlier AP change,AP_difference_mean,Random Forest,condition=Isolation Forest 5%,AP_difference_mean,-0.003004327778685445,paired fold differences: iforest
+outlier AP change,AP_difference_sd,Random Forest,condition=Isolation Forest 5%,AP_difference_sd,0.0011971176657095876,paired fold differences: iforest
+outlier AP change,AP_difference_mean,k-NN,condition=Isolation Forest 5%,AP_difference_mean,-0.0009555581890285936,paired fold differences: iforest
+outlier AP change,AP_difference_sd,k-NN,condition=Isolation Forest 5%,AP_difference_sd,0.00020840890458747235,paired fold differences: iforest
+outlier AP change,AP_difference_mean,GaussianNB,condition=No removal,AP_difference_mean,0.0,paired fold differences: iforest
+outlier AP change,AP_difference_sd,GaussianNB,condition=No removal,AP_difference_sd,0.0,paired fold differences: iforest
+outlier AP change,AP_difference_mean,Logistic Regression,condition=No removal,AP_difference_mean,0.0,paired fold differences: iforest
+outlier AP change,AP_difference_sd,Logistic Regression,condition=No removal,AP_difference_sd,0.0,paired fold differences: iforest
+outlier AP change,AP_difference_mean,Random Forest,condition=No removal,AP_difference_mean,0.0,paired fold differences: iforest
+outlier AP change,AP_difference_sd,Random Forest,condition=No removal,AP_difference_sd,0.0,paired fold differences: iforest
+outlier AP change,AP_difference_mean,k-NN,condition=No removal,AP_difference_mean,0.0,paired fold differences: iforest
+outlier AP change,AP_difference_sd,k-NN,condition=No removal,AP_difference_sd,0.0,paired fold differences: iforest
+detector timing,detector_preprocessing_seconds,,condition=No removal; fold=1,detector_preprocessing_seconds,0.0,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=No removal; fold=1,detector_fit_seconds,0.0,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=No removal; fold=2,detector_preprocessing_seconds,0.0,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=No removal; fold=2,detector_fit_seconds,0.0,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=No removal; fold=3,detector_preprocessing_seconds,0.0,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=No removal; fold=3,detector_fit_seconds,0.0,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=No removal; fold=4,detector_preprocessing_seconds,0.0,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=No removal; fold=4,detector_fit_seconds,0.0,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=No removal; fold=5,detector_preprocessing_seconds,0.0,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=No removal; fold=5,detector_fit_seconds,0.0,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=1,detector_preprocessing_seconds,0.0957137499935925,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=1,detector_fit_seconds,0.20711433375254273,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=2,detector_preprocessing_seconds,0.09513720916584134,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=2,detector_fit_seconds,0.19413604168221354,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=3,detector_preprocessing_seconds,0.10929633304476738,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=3,detector_fit_seconds,0.20224266592413187,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=4,detector_preprocessing_seconds,0.11125479219481349,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=4,detector_fit_seconds,0.20556887472048402,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=5,detector_preprocessing_seconds,0.09595095878466964,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=5,detector_fit_seconds,0.2000838341191411,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=1,detector_preprocessing_seconds,0.09160258434712887,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=1,detector_fit_seconds,0.20032595796510577,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=2,detector_preprocessing_seconds,0.10359933320432901,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=2,detector_fit_seconds,0.19600225007161498,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=3,detector_preprocessing_seconds,0.10074870940297842,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=3,detector_fit_seconds,0.19992579193785787,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=4,detector_preprocessing_seconds,0.13118825014680624,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=4,detector_fit_seconds,0.21003729104995728,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=5,detector_preprocessing_seconds,0.09587495820596814,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=5,detector_fit_seconds,0.20100212469696999,iforest fit_predict
+shared removals,intersection_count,,contamination=0.01; fold=1.0,intersection_count,0.0,intersection of training-row IDs
+shared removals,intersection_count,,contamination=0.01; fold=2.0,intersection_count,0.0,intersection of training-row IDs
+shared removals,intersection_count,,contamination=0.01; fold=3.0,intersection_count,0.0,intersection of training-row IDs
+shared removals,intersection_count,,contamination=0.01; fold=4.0,intersection_count,0.0,intersection of training-row IDs
+shared removals,intersection_count,,contamination=0.01; fold=5.0,intersection_count,0.0,intersection of training-row IDs
+shared removals,intersection_count,,contamination=0.05; fold=1.0,intersection_count,15.0,intersection of training-row IDs
+shared removals,intersection_count,,contamination=0.05; fold=2.0,intersection_count,13.0,intersection of training-row IDs
+shared removals,intersection_count,,contamination=0.05; fold=3.0,intersection_count,7.0,intersection of training-row IDs
+shared removals,intersection_count,,contamination=0.05; fold=4.0,intersection_count,14.0,intersection of training-row IDs
+shared removals,intersection_count,,contamination=0.05; fold=5.0,intersection_count,13.0,intersection of training-row IDs

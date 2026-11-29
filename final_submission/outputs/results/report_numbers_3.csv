@@ -223,26 +223,26 @@ detector timing,detector_preprocessing_seconds,,condition=No removal; fold=4,det
 detector timing,detector_fit_seconds,,condition=No removal; fold=4,detector_fit_seconds,0.0,lof fit_predict
 detector timing,detector_preprocessing_seconds,,condition=No removal; fold=5,detector_preprocessing_seconds,0.0,lof fit_predict
 detector timing,detector_fit_seconds,,condition=No removal; fold=5,detector_fit_seconds,0.0,lof fit_predict
-detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=1,detector_preprocessing_seconds,0.09676520805805922,lof fit_predict
-detector timing,detector_fit_seconds,,condition=LOF 1%; fold=1,detector_fit_seconds,10.07039999961853,lof fit_predict
-detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=2,detector_preprocessing_seconds,0.09452458377927542,lof fit_predict
-detector timing,detector_fit_seconds,,condition=LOF 1%; fold=2,detector_fit_seconds,10.110301041975617,lof fit_predict
-detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=3,detector_preprocessing_seconds,0.09692174987867475,lof fit_predict
-detector timing,detector_fit_seconds,,condition=LOF 1%; fold=3,detector_fit_seconds,10.228944416157901,lof fit_predict
-detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=4,detector_preprocessing_seconds,0.10435662511736155,lof fit_predict
-detector timing,detector_fit_seconds,,condition=LOF 1%; fold=4,detector_fit_seconds,9.970299291890115,lof fit_predict
-detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=5,detector_preprocessing_seconds,0.09253383334726095,lof fit_predict
-detector timing,detector_fit_seconds,,condition=LOF 1%; fold=5,detector_fit_seconds,10.130203125067055,lof fit_predict
-detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=1,detector_preprocessing_seconds,0.09565991582348943,lof fit_predict
-detector timing,detector_fit_seconds,,condition=LOF 5%; fold=1,detector_fit_seconds,10.210322833620012,lof fit_predict
-detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=2,detector_preprocessing_seconds,0.09235216677188873,lof fit_predict
-detector timing,detector_fit_seconds,,condition=LOF 5%; fold=2,detector_fit_seconds,10.075718624982983,lof fit_predict
-detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=3,detector_preprocessing_seconds,0.09404958318918943,lof fit_predict
-detector timing,detector_fit_seconds,,condition=LOF 5%; fold=3,detector_fit_seconds,10.210503167007118,lof fit_predict
-detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=4,detector_preprocessing_seconds,0.09148545889183879,lof fit_predict
-detector timing,detector_fit_seconds,,condition=LOF 5%; fold=4,detector_fit_seconds,10.009775499813259,lof fit_predict
-detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=5,detector_preprocessing_seconds,0.13980670785531402,lof fit_predict
-detector timing,detector_fit_seconds,,condition=LOF 5%; fold=5,detector_fit_seconds,9.666811250150204,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=1,detector_preprocessing_seconds,0.10994420805945992,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 1%; fold=1,detector_fit_seconds,11.641072541940957,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=2,detector_preprocessing_seconds,0.1036954578012228,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 1%; fold=2,detector_fit_seconds,11.849903791677207,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=3,detector_preprocessing_seconds,0.09456595778465271,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 1%; fold=3,detector_fit_seconds,11.113117749802768,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=4,detector_preprocessing_seconds,0.09417791571468115,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 1%; fold=4,detector_fit_seconds,10.37917337520048,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 1%; fold=5,detector_preprocessing_seconds,0.09376975009217858,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 1%; fold=5,detector_fit_seconds,9.756889458280057,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=1,detector_preprocessing_seconds,0.09241987485438585,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 5%; fold=1,detector_fit_seconds,11.811561333015561,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=2,detector_preprocessing_seconds,0.11972033372148871,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 5%; fold=2,detector_fit_seconds,11.2187181673944,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=3,detector_preprocessing_seconds,0.09674862492829561,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 5%; fold=3,detector_fit_seconds,11.521560541819781,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=4,detector_preprocessing_seconds,0.09391950024291873,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 5%; fold=4,detector_fit_seconds,10.990993208251894,lof fit_predict
+detector timing,detector_preprocessing_seconds,,condition=LOF 5%; fold=5,detector_preprocessing_seconds,0.09196579176932573,lof fit_predict
+detector timing,detector_fit_seconds,,condition=LOF 5%; fold=5,detector_fit_seconds,9.726596834138036,lof fit_predict
 outlier removals,removed_count,,condition=No removal; fold=1,removed_count,0,iforest training-only detector
 outlier removals,removed_fraction,,condition=No removal; fold=1,removed_fraction,0.0,iforest training-only detector
 outlier removals,training_high_income_rate,,condition=No removal; fold=1,training_high_income_rate,0.086125,iforest training-only detector
@@ -377,26 +377,26 @@ detector timing,detector_preprocessing_seconds,,condition=No removal; fold=4,det
 detector timing,detector_fit_seconds,,condition=No removal; fold=4,detector_fit_seconds,0.0,iforest fit_predict
 detector timing,detector_preprocessing_seconds,,condition=No removal; fold=5,detector_preprocessing_seconds,0.0,iforest fit_predict
 detector timing,detector_fit_seconds,,condition=No removal; fold=5,detector_fit_seconds,0.0,iforest fit_predict
-detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=1,detector_preprocessing_seconds,0.0957137499935925,iforest fit_predict
-detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=1,detector_fit_seconds,0.20711433375254273,iforest fit_predict
-detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=2,detector_preprocessing_seconds,0.09513720916584134,iforest fit_predict
-detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=2,detector_fit_seconds,0.19413604168221354,iforest fit_predict
-detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=3,detector_preprocessing_seconds,0.10929633304476738,iforest fit_predict
-detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=3,detector_fit_seconds,0.20224266592413187,iforest fit_predict
-detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=4,detector_preprocessing_seconds,0.11125479219481349,iforest fit_predict
-detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=4,detector_fit_seconds,0.20556887472048402,iforest fit_predict
-detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=5,detector_preprocessing_seconds,0.09595095878466964,iforest fit_predict
-detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=5,detector_fit_seconds,0.2000838341191411,iforest fit_predict
-detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=1,detector_preprocessing_seconds,0.09160258434712887,iforest fit_predict
-detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=1,detector_fit_seconds,0.20032595796510577,iforest fit_predict
-detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=2,detector_preprocessing_seconds,0.10359933320432901,iforest fit_predict
-detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=2,detector_fit_seconds,0.19600225007161498,iforest fit_predict
-detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=3,detector_preprocessing_seconds,0.10074870940297842,iforest fit_predict
-detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=3,detector_fit_seconds,0.19992579193785787,iforest fit_predict
-detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=4,detector_preprocessing_seconds,0.13118825014680624,iforest fit_predict
-detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=4,detector_fit_seconds,0.21003729104995728,iforest fit_predict
-detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=5,detector_preprocessing_seconds,0.09587495820596814,iforest fit_predict
-detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=5,detector_fit_seconds,0.20100212469696999,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=1,detector_preprocessing_seconds,0.09177537495270371,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=1,detector_fit_seconds,0.20316904224455357,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=2,detector_preprocessing_seconds,0.09308758284896612,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=2,detector_fit_seconds,0.19490699982270598,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=3,detector_preprocessing_seconds,0.10170708410441875,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=3,detector_fit_seconds,0.20271383365616202,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=4,detector_preprocessing_seconds,0.09360562497749925,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=4,detector_fit_seconds,0.19909120863303542,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 1%; fold=5,detector_preprocessing_seconds,0.09412062494084239,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 1%; fold=5,detector_fit_seconds,0.1988885411992669,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=1,detector_preprocessing_seconds,0.09106437489390373,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=1,detector_fit_seconds,0.20033554220572114,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=2,detector_preprocessing_seconds,0.0944955418817699,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=2,detector_fit_seconds,0.19450462516397238,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=3,detector_preprocessing_seconds,0.09279079176485538,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=3,detector_fit_seconds,0.19407070893794298,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=4,detector_preprocessing_seconds,0.17489724978804588,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=4,detector_fit_seconds,0.1995379999279976,iforest fit_predict
+detector timing,detector_preprocessing_seconds,,condition=Isolation Forest 5%; fold=5,detector_preprocessing_seconds,0.0955986250191927,iforest fit_predict
+detector timing,detector_fit_seconds,,condition=Isolation Forest 5%; fold=5,detector_fit_seconds,0.19958016695454717,iforest fit_predict
 shared removals,intersection_count,,contamination=0.01; fold=1.0,intersection_count,0.0,intersection of training-row IDs
 shared removals,intersection_count,,contamination=0.01; fold=2.0,intersection_count,0.0,intersection of training-row IDs
 shared removals,intersection_count,,contamination=0.01; fold=3.0,intersection_count,0.0,intersection of training-row IDs

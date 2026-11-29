@@ -19,9 +19,10 @@ See [final_submission/README.md](final_submission/README.md) for dependencies, d
 ```text
 README.md
 final_submission/
+  helpers/
 src/
 scripts/
-  build_final_notebooks.py
+  compare_outputs.py
   make_submission_zip.py
 requirements.txt
 .gitignore
@@ -39,15 +40,17 @@ archive/
 python scripts/make_submission_zip.py
 ```
 
-This creates `final_submission_Nagano.zip` containing the submission `README.md` and the three `.ipynb` files only. Data and generated outputs are excluded. The ZIP is ignored by Git.
+This creates `final_submission_Nagano.zip` containing the submission `README.md` and the three executed `.ipynb` files, and `helpers/**/*.py` sources only. Data, generated outputs, Python caches, and kernel IPC files are excluded. Packaging checks sequential execution counts, saved errors, and the 20,000 KB compressed size cap. The ZIP is ignored by Git.
 
-## Rebuild the final notebooks
+## Validate refactored outputs
+
+Run the notebooks from `final_submission/` with the included `helpers/` package. The earlier notebook builder is retained under `archive/scripts/` for reference.
 
 ```bash
-python scripts/build_final_notebooks.py
+python scripts/compare_outputs.py
 ```
 
-The generator reads `src/`, `archive/notebooks/`, and `archive/results/`. Its default output directory is `final_submission/`; rebuilding clears saved notebook outputs. To generate a separate copy, use `--output-dir /tmp/nagano-notebooks`.
+This external comparison checks `final_submission/outputs/results/` against the snapshot in `archive/final_outputs_before_refactor/results/` and writes `archive/refactor_comparison.csv`. Approved verification files and timing values are excluded; other numeric values use absolute tolerance `1e-9`. For incremental checks after each notebook, use `--files` to select filenames or prefixes and `--allow-missing` for outputs not yet generated. Final validation must omit `--allow-missing` and compare all files.
 
 ## Archive
 
