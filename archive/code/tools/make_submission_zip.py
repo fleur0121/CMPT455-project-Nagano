@@ -5,7 +5,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 import json
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 SOURCE = ROOT / "final_submission"
 FILES = ["README.md", "1_eda_preprocessing.ipynb",
          "2_classification_feature_selection.ipynb", "3_clustering_outliers.ipynb"]

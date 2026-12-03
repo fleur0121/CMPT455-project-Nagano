@@ -19,7 +19,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 TOLERANCE = Decimal('1e-9')
 NON_FAILURE_STATUSES = {'matched', 'allowed_missing_file'}
 REPORT_COLUMNS = ['filename', 'key', 'column', 'old', 'new', 'status']
@@ -149,11 +149,11 @@ def compare_frames(filename, old, new, emit):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--baseline', type=Path,
-                        default=ROOT / 'archive/final_outputs_before_refactor/results')
+                        default=ROOT / 'archive/results/final_outputs_before_refactor/results')
     parser.add_argument('--current', type=Path,
                         default=ROOT / 'final_submission/outputs/results')
     parser.add_argument('--report', type=Path,
-                        default=ROOT / 'archive/refactor_comparison.csv')
+                        default=ROOT / 'archive/results/refactor_comparison.csv')
     parser.add_argument('--files', nargs='+', help='CSV names, globs, or prefixes; comma-separated lists also accepted')
     parser.add_argument('--exclude-baseline-checks', action='store_true', default=True,
                         help='Exclude the two approved baseline-check files (default)')

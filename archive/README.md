@@ -1,13 +1,25 @@
-# Archived project stages
+# Archived project code and results
 
-This folder preserves earlier project stages. The final notebooks are in [../final_submission/](../final_submission/).
+This folder preserves earlier project stages. The final submission is in [../final_submission/](../final_submission/).
 
-- `notebooks/`: individual notebooks 01–10 and Japanese study copies.
-- `results/`: CSV results saved by the individual experiments.
-- `scripts/`: earlier notebook generators and the Japanese translation JSON.
-- `submission/`: the previous EDA and preprocessing submission.
+- `code/notebooks/`: individual experiment notebooks and Japanese copies.
+- `code/notebook_generators/`: earlier generators and translation JSON.
+- `code/src/`: earlier shared Python modules.
+- `code/final_submission_before_refactor/`: the earlier three-notebook submission.
+- `code/tools/`: the ZIP builder and external output-comparison tool.
+- `code/requirements.txt`: the earlier project package list.
+- `results/experiment_results/`: individual experiment CSVs.
+- `results/final_outputs_before_refactor/`: saved outputs before the refactor.
+- `results/refactor_comparison.csv`: external comparison results.
+- `phase2_submission/`: the earlier EDA and preprocessing submission, including its notebook, report PDF, and code.
 
-The archived notebooks and generators retain their original contents. Moving them changed their relative paths, so they do not run unchanged from this layout. The original paths and commands below describe the previous repository layout.
+Build the submission ZIP from the repository root:
+
+```bash
+python archive/code/tools/make_submission_zip.py
+```
+
+The sections below describe the earlier layout. The archived notebooks and generators retain their original contents and do not run unchanged from this location because their relative paths changed.
 
 ## EDA and preprocessing notebooks
 
