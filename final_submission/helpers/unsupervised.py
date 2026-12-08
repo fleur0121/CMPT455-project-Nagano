@@ -102,6 +102,13 @@ def pca_projection(Z):
 def _record_warnings(caught, records, condition, fold, phase, model):
     """Input: captured warnings and run labels. Return: None; append diagnostic records."""
     for item in caught:
+        if (
+            item.category is DeprecationWarning
+            and str(item.message).startswith(
+                "scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated"
+            )
+        ):
+            continue
         records.append(
             {
                 "condition": condition,
