@@ -27,7 +27,7 @@ final_submission/
   2_classification_feature_selection.ipynb
   3_clustering_outliers.ipynb
   helpers/
-  outputs/
+  outputs/  # Created when the notebooks run
 archive/
   README.md
   code/
